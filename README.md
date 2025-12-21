@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Alekhya Bulusu</h1>
-<h3 align="center">An aspiring back-end developer from India</h3>
+<h3 align="center">Currently pursuing my Master's in Data Science at Northeastern University</h3>
 <img align="right" alt="Coding" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFqyFH-AyD8-uAp4_v9SdiodJd6c3JcDXn38l_Fpv7lQ&s">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alekhyabulusu&label=Profile%20views&color=0e75b6&style=flat" alt="alekhyabulusu" /> </p>
 
-- 🌱 I’m currently learning **Machine Learning, SQL, LLMs**
+- 🌱 I’m currently exploring **Machine Learning, Deep Learning & LLMs**
 
 - 📫 How to reach me **alekhyabulusu6@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1sfvykATLMGuoMauCwUmLUxTHsTzQoqsy/view?usp=drive_link](https://drive.google.com/file/d/1sfvykATLMGuoMauCwUmLUxTHsTzQoqsy/view?usp=drive_link)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1X26U5no9eYP7F1njrD3BBLEA-Zjrf81a/view?usp=sharing](https://drive.google.com/file/d/1X26U5no9eYP7F1njrD3BBLEA-Zjrf81a/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
