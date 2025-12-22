@@ -123,9 +123,6 @@
 
 <br>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=alekhyabulusu&theme=tokyonight" alt="alekhyabulusu" /></p>
-
-<br>
 
 <h2 align="left">Connect with me</h2>
 <p align="left">
