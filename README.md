@@ -19,7 +19,7 @@
     <td width="50%">
       <h3 align="center">AURORA</h3>
       <p align="center">
-        <a href="https://github.com/alekhyabulusu/AURORA" target="_blank">
+        <a href="https://github.com/alekhyabulusu/Aurora-GP" target="_blank">
           <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
@@ -114,12 +114,21 @@
 </p>
 
 <br>
+<h2 align="left">📈 Contributions & Activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alekhyabulusu&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+</p>
+
+<br>
 
 <h2 align="left">📊 GitHub Stats</h2>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=alekhyabulusu&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="alekhyabulusu" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=alekhyabulusu&show_icons=true&locale=en&theme=tokyonight" alt="alekhyabulusu" /></p>
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=alekhyabulusu&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="alekhyabulusu" />
+  <img width="51%" src="https://github-readme-streak-stats.herokuapp.com/?user=alekhyabulusu&theme=tokyonight&hide_border=true" alt="alekhyabulusu" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs?username=alekhyabulusu&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="alekhyabulusu" />
+</p>
 
 <br>
 
@@ -128,4 +137,5 @@
 <p align="left">
 <a href="https://linkedin.com/in/alekhyabulusu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/></a>
 <a href="mailto:bulusu.a@northeastern.edu"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
+<a href="https://instagram.com/alekhyabulusu" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram"/></a>
 </p>
