@@ -117,7 +117,7 @@
 <h2 align="left">📈 Contributions & Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alekhyabulusu&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/2f4a8a/alekhyabulusu" alt="Contribution Chart" width="100%" />
 </p>
 
 <br>
