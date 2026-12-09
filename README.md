@@ -3,7 +3,7 @@
 
 <img align="right" alt="Coding" width="380" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFqyFH-AyD8-uAp4_v9SdiodJd6c3JcDXn38l_Fpv7lQ&s">
 
-<p align="left"> <a href="https://alekhyabulusu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=flat" alt="portfolio"/></a> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=alekhyabulusu&label=Profile%20views&color=0e75b6&style=flat" alt="alekhyabulusu" /> </p>
 
 - 🔬 **Currently building:** [Silent-RAG-Failures](https://github.com/alekhyabulusu/Silent-RAG-Failures) (label-free detection of RAG retrieval degradation) · [Boston Resilience Twin](https://github.com/alekhyabulusu/boston-resilience-twin) (MLOps pipeline forecasting 311 storm demand, with fairness checks across neighborhoods)
 - 📝 Preprint on region-aware Gaussian Processes · 👩‍🏫 Graduate TA, DA5030 (ML & Data Mining)
