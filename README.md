@@ -85,6 +85,9 @@
         <a href="https://github.com/alekhyabulusu/Salescope" target="_blank">
           <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
+        <a href="https://salescope.streamlit.app/" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+        </a>
       </p>
       <p><strong>Retail Sales Analytics Dashboard</strong></p>
       <p>Customer segmentation and time-based sales analysis across 3 branches, delivered as an interactive Streamlit dashboard covering $320K+ in revenue.</p>
