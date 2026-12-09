@@ -3,7 +3,7 @@
 
 <img align="right" alt="Coding" width="380" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFqyFH-AyD8-uAp4_v9SdiodJd6c3JcDXn38l_Fpv7lQ&s">
 
-<p align="left"> <a href="https://alekhyabulusu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=flat" alt="portfolio"/></a> <img src="https://komarev.com/ghpvc/?username=alekhyabulusu&label=Profile%20views&color=0e75b6&style=flat" alt="alekhyabulusu" /> </p>
+<p align="left"> <a href="https://alekhyabulusu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=flat" alt="portfolio"/></a> </p>
 
 - 🔬 **Currently building:** [Silent-RAG-Failures](https://github.com/alekhyabulusu/Silent-RAG-Failures) (label-free detection of RAG retrieval degradation) · [Boston Resilience Twin](https://github.com/alekhyabulusu/boston-resilience-twin) (MLOps pipeline forecasting 311 storm demand, with fairness checks across neighborhoods)
 - 📝 Preprint on region-aware Gaussian Processes · 👩‍🏫 Graduate TA, DA5030 (ML & Data Mining)
@@ -97,30 +97,47 @@
 
 <h2 align="left">🛠️ Tech Stack</h2>
 
-<p align="left"><b>Languages & ML:</b><br>
+<p align="left"><b>Languages:</b><br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+</p>
+
+<p align="left"><b>ML & Deep Learning:</b><br>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 </p>
 
 <p align="left"><b>LLMs & RAG:</b><br>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white"/>
+<img src="https://img.shields.io/badge/LlamaIndex-8A2BE2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge"/>
 </p>
 
-<p align="left"><b>Build & Ship:</b><br>
+<p align="left"><b>MLOps & Cloud:</b><br>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+</p>
+
+<p align="left"><b>Apps & Data:</b><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
 
