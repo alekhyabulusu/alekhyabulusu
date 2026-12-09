@@ -3,7 +3,7 @@
 
 <img align="right" alt="Coding" width="380" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFqyFH-AyD8-uAp4_v9SdiodJd6c3JcDXn38l_Fpv7lQ&s">
 
-<p align="left"> <a href="https://alekhyabulusu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" alt="portfolio"/></a> <img src="https://komarev.com/ghpvc/?username=alekhyabulusu&label=Profile%20views&color=0e75b6&style=flat" alt="alekhyabulusu" /> </p>
+<p align="left"> <a href="https://alekhyabulusu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=flat" alt="portfolio"/></a> <img src="https://komarev.com/ghpvc/?username=alekhyabulusu&label=Profile%20views&color=0e75b6&style=flat" alt="alekhyabulusu" /> </p>
 
 - 🔬 **Currently building:** [Silent-RAG-Failures](https://github.com/alekhyabulusu/Silent-RAG-Failures) (label-free detection of RAG retrieval degradation) · [Boston Resilience Twin](https://github.com/alekhyabulusu/boston-resilience-twin) (MLOps pipeline forecasting 311 storm demand, with fairness checks across neighborhoods)
 - 📝 Preprint on region-aware Gaussian Processes · 👩‍🏫 Graduate TA, DA5030 (ML & Data Mining)
@@ -53,15 +53,18 @@
       <p><code>scikit-learn</code> <code>Healthcare ML</code></p>
     </td>
     <td width="50%">
-      <h3 align="center">Speech Chatbot</h3>
+      <h3 align="center">Boston Resilience Twin</h3>
       <p align="center">
-        <a href="https://github.com/alekhyabulusu/chatbot" target="_blank">
+        <a href="https://github.com/alekhyabulusu/boston-resilience-twin" target="_blank">
           <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
+        <a href="https://brt-web-fd5hb7c3ia-ue.a.run.app/" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+        </a>
       </p>
-      <p><strong>Speech-to-Speech Conversational AI</strong></p>
-      <p>End-to-end voice chatbot integrating speech recognition, NLP, and text-to-speech synthesis.</p>
-      <p><code>NLP</code> <code>Speech Recognition</code> <code>TTS</code></p>
+      <p><strong>Production MLOps for City Services</strong></p>
+      <p>Forecasts nightly which Boston neighborhoods will see a surge in storm-related 311 requests. Grades every forecast, monitors fairness and drift, and retrains automatically on Google Cloud.</p>
+      <p><code>Airflow</code> <code>MLflow</code> <code>Vertex AI</code> <code>Cloud Run</code></p>
     </td>
   </tr>
   <tr>
