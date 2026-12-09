@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Alekhya Bulusu</h1>
-<h3 align="center">MS Data Science @ Northeastern University · Graduate TA · AI/ML Engineer<br>Building end-to-end ML products, from research to deployment</h3>
+<h3 align="center">MS Data Science @ Northeastern University · Graduate TA · AI/ML Engineer<br>Building end-to-end ML products</h3>
 
 <img align="right" alt="Coding" width="380" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFqyFH-AyD8-uAp4_v9SdiodJd6c3JcDXn38l_Fpv7lQ&s">
 
